@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:52+09:00",
+  "updatedAt": "2026-11-30T05:47+09:00",
   "count": 48,
   "errors": [
     "経済産業省"
@@ -19,9 +19,9 @@
       "importance": 3
     },
     {
-      "id": "8a3325345f34",
+      "id": "6ae8eaac5abd",
       "title": "外国為替市況（11月27日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261127.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261127.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-27T17:40+09:00",
@@ -56,9 +56,9 @@
       "importance": 2
     },
     {
-      "id": "6d132de435c4",
+      "id": "be7f3825f05d",
       "title": "外国為替市況（11月26日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261126.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261126.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-26T17:40+09:00",
@@ -69,9 +69,9 @@
       "importance": 2
     },
     {
-      "id": "fb0bedab173d",
+      "id": "95a71a42000a",
       "title": "外国為替市況（11月25日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261125.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261125.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-25T17:40+09:00",
@@ -94,9 +94,9 @@
       "importance": 2
     },
     {
-      "id": "d5367dc8e89f",
+      "id": "46481fb506d4",
       "title": "外国為替市況（11月24日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261124.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261124.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-24T17:40+09:00",
@@ -417,9 +417,9 @@
       "importance": 1
     },
     {
-      "id": "3f120b227498",
+      "id": "7f7b50c135bd",
       "title": "「民間金融機関の資産・負債」の訂正について",
-      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261126a.htm",
+      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261126a.htm",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-26T08:50+09:00",
@@ -429,9 +429,9 @@
       "importance": 1
     },
     {
-      "id": "4a1783d0d781",
+      "id": "7483c748af29",
       "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
-      "url": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
+      "url": "https://www.boj.or.jp/statistics/outline/note/notest32.htm",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-26T08:50+09:00",
