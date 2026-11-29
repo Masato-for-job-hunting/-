@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T16:03+09:00",
-  "count": 46,
+  "updatedAt": "2026-11-29T17:16+09:00",
+  "count": 48,
   "errors": [
     "経済産業省"
   ],
@@ -107,6 +107,118 @@
       "importance": 2
     },
     {
+      "id": "8349e3fd835a",
+      "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/chuui/angoushisan_mutouroku.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-28T03:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "7edff27c4f1c",
+      "title": "無登録で暗号資産交換業を行う者（BeyonBank）に対する警告書の発出について公表しました。",
+      "url": "https://www.fsa.go.jp/policy/virtual_currency02/beyonbank_keikokushiryo.pdf",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-28T03:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "e829d0260f71",
+      "title": "「金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令の一部を改正する内閣府令（案）」に対するパブリックコメントの実施について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/shouken/20261127/20261127.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-28T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "dbdf12762c80",
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）の開催について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/singi/20261204.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-28T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a97bff33ca3a",
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月24日）について掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261124-1.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-28T01:28+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "4bd76b20ddd0",
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「量子コンピューティングが金融市場に与える影響」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/ios/20261127/20261127-1.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-27T23:00+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a557143a94f9",
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「金融資産のトークン化：2026年モニタリングレポート」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/ios/20261127/20261127-2.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-27T23:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "d248d77c8e55",
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「『資産運用におけるサステナビリティに関連した実務、方針、手続及び開示に関する提言』の実施に係るテーマ別レビュー」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/ios/20261127/20261127-3.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-27T23:00+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "f9561b41c37e",
+      "title": "国際関係,監査監督機関国際フォーラムによる「監査業界への新形態の投資に関するレポート」について公表しました。",
+      "url": "https://www.fsa.go.jp/ifiar/20261127.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-27T19:25+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
       "id": "04f0a66530d7",
       "title": "【記者会見】田村審議委員（山梨、11月26日分）",
       "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261127a.pdf",
@@ -150,6 +262,18 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-11-27T10:15+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "195a6bb7e4b5",
+      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第３回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261126.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-11-27T03:30+09:00",
       "categories": [
         "政策・統計"
       ],
@@ -375,104 +499,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-11-25T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "e848382433f5",
-      "title": "「AI等の健全な利活用の推進に関する研究会」（第１回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261124.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T02:00+09:00",
-      "categories": [
-        "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "861e9a904599",
-      "title": "国際関係,金融安定理事会による「金融機関の実効的な破綻処理の枠組みの主要な特性」に整合的な破綻処理計画基準に服する保険会社のリストを公表しました。",
-      "url": "https://www.fsa.go.jp/inter/fsf/20261124/20261124.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "7a47f70b800d",
-      "title": "国際関係,バーゼル銀行監督委員会による議事要旨について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/bis/20261124/20261124.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T02:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "82c67a524c9d",
-      "title": "令和８年11月20日からの大雪に係る災害等に対する金融上の措置について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261124.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T01:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "2ceab9318a2c",
-      "title": "移行期間特例業務の時限措置終了に伴い「海外投資家等特例業務を行うみなさまへ」のページを更新しました。",
-      "url": "https://www.fsa.go.jp/common/shinsei/spbfitp/index.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T00:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "41e6e34d0c9b",
-      "title": "「金融商品取引業者等向けの総合的な監督指針」の一部改正について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261124/20261124.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T00:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "f71248870bf1",
-      "title": "採用,期間業務職員（事務補佐員）を募集しています。",
-      "url": "https://www.fsa.go.jp/common/recruit/r8/kanbohisyo-01/kanbohisyo-01.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T23:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "bc8ca7e4771e",
-      "title": "採用,非常勤職員（事務補佐員【障害者】）を募集しています。",
-      "url": "https://www.fsa.go.jp/common/recruit/r8/kanbohisyo-02/kanbohisyo-02.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T23:00+09:00",
       "categories": [
         "政策・統計"
       ],
