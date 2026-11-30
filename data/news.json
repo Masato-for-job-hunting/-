@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T14:14+09:00",
-  "count": 51,
+  "updatedAt": "2026-11-30T15:50+09:00",
+  "count": 52,
   "errors": [
     "経済産業省"
   ],
@@ -118,6 +118,18 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "726517335184",
+      "title": "Economic & Social Research No.54 2026年秋号",
+      "url": "https://www.esri.cao.go.jp/jp/esri/esr/esr.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-11-30T14:09+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "34a57b026bf2",
