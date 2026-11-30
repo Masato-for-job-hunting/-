@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T10:06+09:00",
-  "count": 49,
+  "updatedAt": "2026-11-30T11:25+09:00",
+  "count": 51,
   "errors": [
     "経済産業省"
   ],
@@ -118,6 +118,31 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "34a57b026bf2",
+      "title": "決済動向（10月）",
+      "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-11-30T11:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a514ab4076af",
+      "title": "学生向けコンテスト「第22回 日銀グランプリ」決勝大会の結果について",
+      "url": "http://www.boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-11-30T11:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "8349e3fd835a",
