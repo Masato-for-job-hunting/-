@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-01T08:59+09:00",
-  "count": 55,
+  "updatedAt": "2026-12-01T10:32+09:00",
+  "count": 42,
   "errors": [
+    "日本銀行",
     "経済産業省"
   ],
   "items": [
@@ -14,32 +15,6 @@
       "published": "2026-12-01T00:30+09:00",
       "categories": [
         "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "da723ee94fdd",
-      "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
-      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-30T10:05+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "adf7c7e9e36b",
-      "title": "【挨拶】田村審議委員「わが国の経済・物価情勢と金融政策」（山梨）",
-      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261126a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-26T10:00+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 3
@@ -116,18 +91,6 @@
       "published": "2026-11-25T17:40+09:00",
       "categories": [
         "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "d1ab14ca66d0",
-      "title": "消費者物価のコア指標",
-      "url": "http://www.boj.or.jp/research/research_data/cpi/index.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T14:00+09:00",
-      "categories": [
         "政策・統計"
       ],
       "importance": 2
@@ -219,19 +182,6 @@
       "importance": 1
     },
     {
-      "id": "1d451c626004",
-      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）［日程更新］",
-      "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-30T17:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "4ae6dbe85ee4",
       "title": "第94回公共料金等専門調査会【11月27日開催】",
       "url": "https://www.cao.go.jp/consumer/kabusoshiki/kokyoryokin/senmon/094/shiryou/index.html",
@@ -259,23 +209,10 @@
       "id": "34a57b026bf2",
       "title": "決済動向（10月）",
       "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-30T11:00+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a514ab4076af",
-      "title": "学生向けコンテスト「第22回 日銀グランプリ」決勝大会の結果について",
-      "url": "http://www.boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-30T11:00+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 1
@@ -393,18 +330,6 @@
       "importance": 1
     },
     {
-      "id": "04f0a66530d7",
-      "title": "【記者会見】田村審議委員（山梨、11月26日分）",
-      "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261127a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-27T16:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "cd0dd2ff8213",
       "title": "第15回人工知能（AI）技術の利用と消費者問題に関する専門調査会【11月26日開催】",
       "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/015/shiryou/index.html",
@@ -430,50 +355,12 @@
       "importance": 1
     },
     {
-      "id": "42635f72a8ca",
-      "title": "【講演】神山理事「デジタルマネーと決済：新たなパラダイムへの移行」（IMF MCM-OAP Seminar in Tokyo）",
-      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261127a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-27T10:15+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "5535c04cfdf9",
-      "title": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」の公表について",
-      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-26T17:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "a749f4d43fe5",
       "title": "令和8年度上半期末の日本銀行保有外貨資産の残高",
       "url": "http://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-26T16:10+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "aaecc45ed42e",
-      "title": "地域金融強化のための特別当座預金制度に基づく特別付利の実施について",
-      "url": "http://www.boj.or.jp/finsys/rfs/rfs261126.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-26T16:00+09:00",
       "categories": [
         "銀行・金利",
         "政策・統計"
@@ -558,7 +445,7 @@
       "id": "c251f289351c",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-25T17:00+09:00",
       "categories": [
@@ -572,7 +459,7 @@
       "id": "3986783a89cd",
       "title": "営業毎旬報告（11月20日現在）",
       "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261120.htm",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-25T10:00+09:00",
       "categories": [
@@ -584,7 +471,7 @@
       "id": "be8af915bb62",
       "title": "貸出約定平均金利（9月）",
       "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-25T08:50+09:00",
       "categories": [
@@ -597,36 +484,10 @@
       "id": "e4c1d328e210",
       "title": "企業向けサービス価格指数（10月）",
       "url": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-11-25T08:50+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c3ce68aca56e",
-      "title": "バーゼル銀行監督委員会による議事要旨の公表について",
-      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261124a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T17:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c463bbdf464c",
-      "title": "日本銀行政策委員会月報（令和8年10月号）",
-      "url": "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2610.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T16:30+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 1
@@ -662,30 +523,6 @@
       "source": "内閣府",
       "sourceType": "一次情報",
       "published": "2026-11-24T14:56+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "302ee0ce3e6d",
-      "title": "令和8年11月20日からの大雪に係る災害等に対する金融上の措置について（福島県）",
-      "url": "http://www.boj.or.jp/about/bcp/fso/fso261124a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T13:30+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "cf51f83b9272",
-      "title": "サービス産業動態統計調査（2026年（令和8年）9月分速報、2026年（令和8年）6月分確報）",
-      "url": "https://www.stat.go.jp/data/mbss/kekka.html",
-      "source": "総務省統計局",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T09:00+09:00",
       "categories": [
         "政策・統計"
       ],
