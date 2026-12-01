@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:24+09:00",
+  "updatedAt": "2026-12-01T20:00+09:00",
   "count": 54,
   "errors": [
     "経済産業省"
@@ -43,6 +43,19 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "1314e55083f0",
+      "title": "外国為替市況（12月1日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261201.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-01T17:50+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "88dd1c155370",
@@ -128,19 +141,6 @@
       "sourceType": "一次情報",
       "published": "2026-11-25T14:00+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "d5367dc8e89f",
-      "title": "外国為替市況（11月24日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261124.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T17:40+09:00",
-      "categories": [
-        "証券・市場",
         "政策・統計"
       ],
       "importance": 2
