@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T12:36+09:00",
-  "count": 54,
+  "updatedAt": "2026-12-01T14:44+09:00",
+  "count": 56,
   "errors": [
     "経済産業省"
   ],
@@ -146,6 +146,43 @@
       "importance": 2
     },
     {
+      "id": "e373d97a1e9c",
+      "title": "【記者会見】植田総裁（名古屋、11月30日分）",
+      "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-01T14:10+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "9bc1a8eed202",
+      "title": "日・韓国間の二国間通貨スワップ契約の更新",
+      "url": "http://www.boj.or.jp/intl_finance/cooperate/coop261201a.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-01T14:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "20465656b4cc",
+      "title": "日銀当座預金増減要因と金融調節（11月実績）",
+      "url": "http://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-01T13:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
       "id": "988538d69aaf",
       "title": "令和９年度食品安全モニター募集について【令和9年1月29日締切】",
       "url": "https://www.fsc.go.jp/monitor/bosyu/2027monitor-bosyu.html",
@@ -154,6 +191,18 @@
       "published": "2026-12-01T09:58+09:00",
       "categories": [
         "メーカー",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "e5b559422ed9",
+      "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-01T09:00+09:00",
+      "categories": [
         "政策・統計"
       ],
       "importance": 1
@@ -443,18 +492,6 @@
       "importance": 1
     },
     {
-      "id": "42635f72a8ca",
-      "title": "【講演】神山理事「デジタルマネーと決済：新たなパラダイムへの移行」（IMF MCM-OAP Seminar in Tokyo）",
-      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261127a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-27T10:15+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "5535c04cfdf9",
       "title": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」の公表について",
       "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm",
@@ -663,18 +700,6 @@
       "source": "内閣府",
       "sourceType": "一次情報",
       "published": "2026-11-24T14:56+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "302ee0ce3e6d",
-      "title": "令和8年11月20日からの大雪に係る災害等に対する金融上の措置について（福島県）",
-      "url": "http://www.boj.or.jp/about/bcp/fso/fso261124a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T13:30+09:00",
       "categories": [
         "政策・統計"
       ],
