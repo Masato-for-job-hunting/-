@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T14:44+09:00",
-  "count": 56,
+  "updatedAt": "2026-12-01T17:24+09:00",
+  "count": 54,
   "errors": [
     "経済産業省"
   ],
@@ -144,6 +144,31 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "c79b02977db1",
+      "title": "債券市場サーベイ（2026年11月調査）",
+      "url": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-01T16:00+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "555f8d306cbc",
+      "title": "添加物専門調査会（第213回）の開催について【12月9日開催】",
+      "url": "https://www.fsc.go.jp/senmon/tenkabutu/annai/te_annai_213.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-01T14:22+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "e373d97a1e9c",
@@ -650,56 +675,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-11-25T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c3ce68aca56e",
-      "title": "バーゼル銀行監督委員会による議事要旨の公表について",
-      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261124a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T17:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c463bbdf464c",
-      "title": "日本銀行政策委員会月報（令和8年10月号）",
-      "url": "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2610.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T16:30+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "9c25deccbbed",
-      "title": "月例経済報告（11月）",
-      "url": "https://www5.cao.go.jp/keizai3/getsurei/getsurei-index.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T16:03+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "4be07445a1d9",
-      "title": "評価技術企画ワーキンググループ（第40回）の開催について【12月2日開催】",
-      "url": "https://www.fsc.go.jp/senmon/sonota/annai/wg_gijutsukikaku_annai_40.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-11-24T14:56+09:00",
       "categories": [
         "政策・統計"
       ],
