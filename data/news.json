@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T10:53+09:00",
-  "count": 54,
+  "updatedAt": "2026-12-02T13:14+09:00",
+  "count": 55,
   "errors": [
     "経済産業省"
   ],
@@ -154,6 +154,18 @@
       "published": "2026-12-02T19:00+09:00",
       "categories": [
         "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "966f83e427a2",
+      "title": "第503回消費者委員会本会議【12月８日開催】",
+      "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/kaisai/index.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T13:02+09:00",
+      "categories": [
         "政策・統計"
       ],
       "importance": 1
