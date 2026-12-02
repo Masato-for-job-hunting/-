@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:40+09:00",
+  "updatedAt": "2026-12-02T10:53+09:00",
   "count": 54,
   "errors": [
     "経済産業省"
@@ -146,6 +146,104 @@
       "importance": 2
     },
     {
+      "id": "99c79bc182de",
+      "title": "あいち銀行に対する信託兼営認可について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/202612kenei.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T19:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "1d8d8f99f9fb",
+      "title": "営業毎旬報告（11月30日現在）",
+      "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T10:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "11e5072fb565",
+      "title": "貸出約定平均金利（10月）",
+      "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T08:50+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "8f3485b7f996",
+      "title": "マネタリーベース（11月）",
+      "url": "http://www.boj.or.jp/statistics/boj/other/mb/mb.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "64ddf6746c8f",
+      "title": "「民間金融機関の資産・負債」の訂正について",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261202a.htm",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "0253218120a4",
+      "title": "国際関係,「MAS International Regulators’ Day」における三好金融国際審議官の講演資料を掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html#Vice_Minister_for_International_Affairs",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T03:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "f3d7b97d10c4",
+      "title": "「預貯金者の意思に基づく個人番号の利用による預貯金口座の管理等に関する法律第十七条の規定に基づき金融機関を定める件」の一部改正について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261201/20261201.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "76e91203d444",
+      "title": "人事異動（令和８年12月１日付幹部名簿の更新）について公表しました。",
+      "url": "https://www.fsa.go.jp/common/about/jinji/index.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T00:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
       "id": "c79b02977db1",
       "title": "債券市場サーベイ（2026年11月調査）",
       "url": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
@@ -245,6 +343,18 @@
       "importance": 1
     },
     {
+      "id": "dbb82c482d9c",
+      "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-01T03:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
       "id": "97713095eb0f",
       "title": "その他,つみたて投資枠対象商品届出一覧及びつみたて投資枠対象商品の概要を更新しました。",
       "url": "https://www.fsa.go.jp/policy/nisa2/products/index.html",
@@ -276,19 +386,6 @@
       "sourceType": "一次情報",
       "published": "2026-12-01T02:00+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "f64dd05e1871",
-      "title": "国際関係,「Singapore FinTech Festival」、「Morgan Stanley Twenty-Fifth Annual Asia Pacific Summit」における伊藤金融庁長官の講演原稿（英語）を掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html#commissioner",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-30T22:30+09:00",
-      "categories": [
-        "IT・通信",
         "政策・統計"
       ],
       "importance": 1
@@ -428,58 +525,6 @@
       "importance": 1
     },
     {
-      "id": "4bd76b20ddd0",
-      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「量子コンピューティングが金融市場に与える影響」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/ios/20261127/20261127-1.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-27T23:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a557143a94f9",
-      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「金融資産のトークン化：2026年モニタリングレポート」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/ios/20261127/20261127-2.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-27T23:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "d248d77c8e55",
-      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「『資産運用におけるサステナビリティに関連した実務、方針、手続及び開示に関する提言』の実施に係るテーマ別レビュー」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/ios/20261127/20261127-3.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-27T23:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "f9561b41c37e",
-      "title": "国際関係,監査監督機関国際フォーラムによる「監査業界への新形態の投資に関するレポート」について公表しました。",
-      "url": "https://www.fsa.go.jp/ifiar/20261127.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-27T19:25+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "04f0a66530d7",
       "title": "【記者会見】田村審議委員（山梨、11月26日分）",
       "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261127a.pdf",
@@ -605,18 +650,6 @@
       "importance": 1
     },
     {
-      "id": "3f120b227498",
-      "title": "「民間金融機関の資産・負債」の訂正について",
-      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261126a.htm",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-11-26T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "4a1783d0d781",
       "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
       "url": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
@@ -639,43 +672,6 @@
       "categories": [
         "銀行・金利",
         "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "3986783a89cd",
-      "title": "営業毎旬報告（11月20日現在）",
-      "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261120.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T10:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "be8af915bb62",
-      "title": "貸出約定平均金利（9月）",
-      "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T08:50+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "e4c1d328e210",
-      "title": "企業向けサービス価格指数（10月）",
-      "url": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T08:50+09:00",
-      "categories": [
         "政策・統計"
       ],
       "importance": 1
