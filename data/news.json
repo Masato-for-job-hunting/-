@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T15:41+09:00",
-  "count": 54,
+  "updatedAt": "2026-12-02T18:32+09:00",
+  "count": 55,
   "errors": [
     "経済産業省"
   ],
@@ -43,6 +43,19 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "9fcb9d41ec45",
+      "title": "外国為替市況（12月2日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261202.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T17:40+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "1314e55083f0",
@@ -121,17 +134,52 @@
       "importance": 2
     },
     {
-      "id": "fb0bedab173d",
-      "title": "外国為替市況（11月25日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261125.pdf",
-      "source": "日本銀行 統計",
+      "id": "2578ef6ee174",
+      "title": "NISA口座の利用状況に関する調査結果（令和８年６月末時点）について更新しました。",
+      "url": "https://www.fsa.go.jp/policy/nisa/20261002.html",
+      "source": "金融庁",
       "sourceType": "一次情報",
-      "published": "2026-11-25T17:40+09:00",
+      "published": "2026-12-03T02:00+09:00",
       "categories": [
-        "証券・市場",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
+    },
+    {
+      "id": "07a57a25521d",
+      "title": "金融審議会「保険制度ワーキング・グループ」（第３回）の開催について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/singi/20261202.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-03T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "6feaced4dfb1",
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第3回）議事録について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijiroku/20261109.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-03T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "af3904e975bd",
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月27日）について掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261127-1.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T20:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "99c79bc182de",
@@ -140,6 +188,33 @@
       "source": "金融庁",
       "sourceType": "一次情報",
       "published": "2026-12-02T19:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "124556e592c8",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T17:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "dc5228d6bdfc",
+      "title": "日本銀行が受入れている担保の残高（11月末）",
+      "url": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-02T17:00+09:00",
       "categories": [
         "銀行・金利",
         "政策・統計"
@@ -489,54 +564,6 @@
       "importance": 1
     },
     {
-      "id": "7edff27c4f1c",
-      "title": "無登録で暗号資産交換業を行う者（BeyonBank）に対する警告書の発出について公表しました。",
-      "url": "https://www.fsa.go.jp/policy/virtual_currency02/beyonbank_keikokushiryo.pdf",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-28T03:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "e829d0260f71",
-      "title": "「金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令の一部を改正する内閣府令（案）」に対するパブリックコメントの実施について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261127/20261127.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-28T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "dbdf12762c80",
-      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）の開催について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/singi/20261204.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-28T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a97bff33ca3a",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月24日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261124-1.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-28T01:28+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "04f0a66530d7",
       "title": "【記者会見】田村審議委員（山梨、11月26日分）",
       "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261127a.pdf",
@@ -657,20 +684,6 @@
       "sourceType": "一次情報",
       "published": "2026-11-26T08:50+09:00",
       "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c251f289351c",
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-25T17:00+09:00",
-      "categories": [
-        "銀行・金利",
         "証券・市場",
         "政策・統計"
       ],
