@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T09:28+09:00",
-  "count": 55,
+  "updatedAt": "2026-12-03T12:06+09:00",
+  "count": 54,
   "errors": [
     "経済産業省"
   ],
@@ -25,19 +25,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-11-30T10:05+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "adf7c7e9e36b",
-      "title": "【挨拶】田村審議委員「わが国の経済・物価情勢と金融政策」（山梨）",
-      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261126a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-26T10:00+09:00",
       "categories": [
         "銀行・金利",
         "政策・統計"
