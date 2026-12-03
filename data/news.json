@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:20+09:00",
+  "updatedAt": "2026-12-03T09:28+09:00",
   "count": 55,
   "errors": [
     "経済産業省"
@@ -132,6 +132,31 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "fd4ca69c6348",
+      "title": "日銀当座預金増減要因（12月見込み）",
+      "url": "http://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-03T08:50+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a208bf796b6c",
+      "title": "「利率別貸出金」の訂正について",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261203a.htm",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-03T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "2578ef6ee174",
@@ -660,31 +685,6 @@
       "sourceType": "一次情報",
       "published": "2026-11-26T14:31+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "01d6691644e6",
-      "title": "住民基本台帳人口移動報告 2026年（令和8年）10月分",
-      "url": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
-      "source": "総務省統計局",
-      "sourceType": "一次情報",
-      "published": "2026-11-26T09:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "4a1783d0d781",
-      "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
-      "url": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-11-26T08:50+09:00",
-      "categories": [
-        "証券・市場",
         "政策・統計"
       ],
       "importance": 1
