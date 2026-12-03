@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T16:48+09:00",
-  "count": 51,
+  "updatedAt": "2026-12-03T19:41+09:00",
+  "count": 50,
   "errors": [
     "経済産業省"
   ],
@@ -17,6 +17,19 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "0d9c593aa6e7",
+      "title": "外国為替市況（12月3日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261203.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-03T17:40+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "9fcb9d41ec45",
@@ -95,17 +108,28 @@
       "importance": 2
     },
     {
-      "id": "6d132de435c4",
-      "title": "外国為替市況（11月26日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261126.pdf",
-      "source": "日本銀行 統計",
+      "id": "90ce4ff3cfdc",
+      "title": "その他,令和８年10月に開催された業界団体との意見交換会において、金融庁が提起した主な論点を公表しました。",
+      "url": "https://www.fsa.go.jp/common/ronten/index.html",
+      "source": "金融庁",
       "sourceType": "一次情報",
-      "published": "2026-11-26T17:40+09:00",
+      "published": "2026-12-04T02:00+09:00",
       "categories": [
-        "証券・市場",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
+    },
+    {
+      "id": "7ca8da47483e",
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261204.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-04T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "560ce9e0d04c",
@@ -514,18 +538,6 @@
       "importance": 1
     },
     {
-      "id": "78d4f0dd7af1",
-      "title": "その他,審判手続のデジタル化について公表しました。",
-      "url": "https://www.fsa.go.jp/policy/kachoukin/05/2026/20261130-01.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-30T19:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "1d451c626004",
       "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）［日程更新］",
       "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
@@ -588,18 +600,6 @@
       "importance": 1
     },
     {
-      "id": "8349e3fd835a",
-      "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
-      "url": "https://www.fsa.go.jp/ordinary/chuui/angoushisan_mutouroku.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-11-28T03:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "04f0a66530d7",
       "title": "【記者会見】田村審議委員（山梨、11月26日分）",
       "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261127a.pdf",
@@ -620,19 +620,6 @@
       "published": "2026-11-27T15:21+09:00",
       "categories": [
         "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "5535c04cfdf9",
-      "title": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」の公表について",
-      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-26T17:00+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 1
