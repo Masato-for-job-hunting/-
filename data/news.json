@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T12:06+09:00",
-  "count": 54,
+  "updatedAt": "2026-12-03T14:10+09:00",
+  "count": 53,
   "errors": [
     "経済産業省"
   ],
@@ -14,19 +14,6 @@
       "published": "2026-12-01T00:30+09:00",
       "categories": [
         "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "da723ee94fdd",
-      "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
-      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-11-30T10:05+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 3
