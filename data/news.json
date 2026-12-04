@@ -1,23 +1,10 @@
 {
-  "updatedAt": "2026-12-04T08:42+09:00",
-  "count": 50,
+  "updatedAt": "2026-12-04T11:10+09:00",
+  "count": 49,
   "errors": [
     "経済産業省"
   ],
   "items": [
-    {
-      "id": "537cc4278f4b",
-      "title": "株式会社プレナスに対する行政処分について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261130/20261130.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T00:30+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 3
-    },
     {
       "id": "0d9c593aa6e7",
       "title": "外国為替市況（12月3日）",
@@ -84,28 +71,30 @@
       "importance": 2
     },
     {
-      "id": "3df584ed4b1f",
-      "title": "消費者物価指数（東京都区部－2026年（令和8年）11月分中旬速報値）（2025年基準）",
-      "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
-      "source": "総務省統計局",
+      "id": "aa4904465286",
+      "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261204/20261204.html",
+      "source": "金融庁",
       "sourceType": "一次情報",
-      "published": "2026-11-27T09:00+09:00",
+      "published": "2026-12-04T19:00+09:00",
       "categories": [
+        "銀行・金利",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
     },
     {
-      "id": "12e8a74f28e1",
-      "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年11月分）",
-      "url": "https://www.stat.go.jp/data/kouri/doukou/3.html",
-      "source": "総務省統計局",
+      "id": "4a1783d0d781",
+      "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
+      "url": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
-      "published": "2026-11-27T09:00+09:00",
+      "published": "2026-12-04T08:50+09:00",
       "categories": [
+        "証券・市場",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "90ce4ff3cfdc",
