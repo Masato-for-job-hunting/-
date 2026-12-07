@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T19:26+09:00",
-  "count": 51,
+  "updatedAt": "2026-12-08T08:58+09:00",
+  "count": 56,
   "errors": [
     "経済産業省"
   ],
@@ -69,6 +69,92 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "6f82316064d6",
+      "title": "家計調査（二人以上の世帯：2026年（令和8年）10月分）",
+      "url": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "96ff30f218c5",
+      "title": "家計消費状況調査結果 支出関連項目：2026年（令和8年）10月分",
+      "url": "https://www.stat.go.jp/data/joukyou/12.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "e2b991488ae5",
+      "title": "2025年基準 消費動向指数（CTI）2026年（令和8年）10月分",
+      "url": "https://www.stat.go.jp/data/cti/index2.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "b1bb46af8417",
+      "title": "貸出・預金動向（11月）",
+      "url": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T08:50+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "692d1ccdca77",
+      "title": "「貸出・預金動向」の訂正について",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261208a.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T08:50+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "94300c2d2733",
+      "title": "四半期別ＧＤＰ速報（2026年7-9月期・2次速報）",
+      "url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T08:24+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "681d5992863a",
+      "title": "2025年度（令和7年度）国民経済計算年次推計（支出側系列等）",
+      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/gaiyou/gaiyou_top.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T08:24+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "5fafd34657c3",
@@ -553,18 +639,6 @@
       "importance": 1
     },
     {
-      "id": "555f8d306cbc",
-      "title": "添加物専門調査会（第213回）の開催について【12月9日開催】",
-      "url": "https://www.fsc.go.jp/senmon/tenkabutu/annai/te_annai_213.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T14:22+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "e373d97a1e9c",
       "title": "【記者会見】植田総裁（名古屋、11月30日分）",
       "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
@@ -597,19 +671,6 @@
       "published": "2026-12-01T13:00+09:00",
       "categories": [
         "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "988538d69aaf",
-      "title": "令和９年度食品安全モニター募集について【令和9年1月29日締切】",
-      "url": "https://www.fsc.go.jp/monitor/bosyu/2027monitor-bosyu.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T09:58+09:00",
-      "categories": [
-        "メーカー",
         "政策・統計"
       ],
       "importance": 1
