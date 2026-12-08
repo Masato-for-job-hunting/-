@@ -1,10 +1,23 @@
 {
-  "updatedAt": "2026-12-08T08:58+09:00",
-  "count": 56,
+  "updatedAt": "2026-12-08T19:37+09:00",
+  "count": 52,
   "errors": [
     "経済産業省"
   ],
   "items": [
+    {
+      "id": "20992442d386",
+      "title": "外国為替市況（12月8日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261208.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T17:40+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
+    },
     {
       "id": "28642cce9625",
       "title": "外国為替市況（12月7日）",
@@ -58,17 +71,42 @@
       "importance": 2
     },
     {
-      "id": "1314e55083f0",
-      "title": "外国為替市況（12月1日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261201.pdf",
-      "source": "日本銀行 統計",
+      "id": "4d324e82458e",
+      "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
+      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
+      "source": "日本銀行",
       "sourceType": "一次情報",
-      "published": "2026-12-01T17:50+09:00",
+      "published": "2026-12-08T17:00+09:00",
       "categories": [
-        "証券・市場",
+        "銀行・金利",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
+    },
+    {
+      "id": "8bc827b34ac8",
+      "title": "農薬第四専門調査会（第54回）の開催について（非公開）【12月16日開催】",
+      "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai4_senmon_54.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T14:40+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a341e4b2f83e",
+      "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
+      "url": "http://www.boj.or.jp/about/organization/notice/index.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-08T10:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "6f82316064d6",
@@ -565,18 +603,6 @@
       "importance": 1
     },
     {
-      "id": "966f83e427a2",
-      "title": "第503回消費者委員会本会議【12月８日開催】",
-      "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/kaisai/index.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-02T13:02+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "1d8d8f99f9fb",
       "title": "営業毎旬報告（11月30日現在）",
       "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
@@ -620,80 +646,6 @@
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-02T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c79b02977db1",
-      "title": "債券市場サーベイ（2026年11月調査）",
-      "url": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T16:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "e373d97a1e9c",
-      "title": "【記者会見】植田総裁（名古屋、11月30日分）",
-      "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T14:10+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "9bc1a8eed202",
-      "title": "日・韓国間の二国間通貨スワップ契約の更新",
-      "url": "http://www.boj.or.jp/intl_finance/cooperate/coop261201a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T14:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "20465656b4cc",
-      "title": "日銀当座預金増減要因と金融調節（11月実績）",
-      "url": "http://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T13:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "e5b559422ed9",
-      "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果",
-      "url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
-      "source": "総務省統計局",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T09:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "02947e2d7fb3",
-      "title": "労働力調査（基本集計）2026年（令和8年）10月分",
-      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
-      "source": "総務省統計局",
-      "sourceType": "一次情報",
-      "published": "2026-12-01T09:00+09:00",
       "categories": [
         "政策・統計"
       ],
