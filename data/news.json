@@ -1,10 +1,23 @@
 {
-  "updatedAt": "2026-12-11T13:17+09:00",
-  "count": 49,
+  "updatedAt": "2026-12-12T06:17+09:00",
+  "count": 51,
   "errors": [
     "経済産業省"
   ],
   "items": [
+    {
+      "id": "6f6abc2ae349",
+      "title": "外国為替市況（12月11日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261211.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T17:40+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
+    },
     {
       "id": "a96c20b7aeaa",
       "title": "外国為替市況（12月10日）",
@@ -70,17 +83,16 @@
       "importance": 2
     },
     {
-      "id": "55d6b0771e58",
-      "title": "外国為替市況（12月4日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261204.pdf",
-      "source": "日本銀行 統計",
+      "id": "bd1177ba4cbd",
+      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
+      "source": "金融庁",
       "sourceType": "一次情報",
-      "published": "2026-12-04T17:45+09:00",
+      "published": "2026-12-12T00:00+09:00",
       "categories": [
-        "証券・市場",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "9c5400f804fb",
@@ -107,12 +119,61 @@
       "importance": 1
     },
     {
+      "id": "115c23b1bac7",
+      "title": "アルコール依存症に対する意識に関する世論調査",
+      "url": "https://survey.gov-online.go.jp",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T17:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "6bbbf2a61001",
+      "title": "第16回人工知能（AI）技術の利用と消費者問題に関する専門調査会【12月10日開催】",
+      "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/016/shiryou/index.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T15:57+09:00",
+      "categories": [
+        "IT・通信",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "1f88c1bedf2f",
+      "title": "通貨及び金融の調節に関する報告書",
+      "url": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T14:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
       "id": "dbfb9568a8db",
       "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
       "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-11T11:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "89c704be55be",
+      "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい（PDF：125KB）",
+      "url": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T09:00+09:00",
       "categories": [
         "政策・統計"
       ],
@@ -498,43 +559,6 @@
       "published": "2026-12-08T08:50+09:00",
       "categories": [
         "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "94300c2d2733",
-      "title": "四半期別ＧＤＰ速報（2026年7-9月期・2次速報）",
-      "url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-08T08:24+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "681d5992863a",
-      "title": "2025年度（令和7年度）国民経済計算年次推計（支出側系列等）",
-      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/gaiyou/gaiyou_top.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-08T08:24+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "871eeaa36737",
-      "title": "「株式市場構造の在り方に関する有識者会議」（第１回）議事要旨について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/gijiyoushi/261113.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-08T03:00+09:00",
-      "categories": [
-        "証券・市場",
         "政策・統計"
       ],
       "importance": 1
