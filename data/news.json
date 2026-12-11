@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T19:42+09:00",
-  "count": 48,
+  "updatedAt": "2026-12-11T13:17+09:00",
+  "count": 49,
   "errors": [
     "経済産業省"
   ],
@@ -81,6 +81,55 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "9c5400f804fb",
+      "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T20:30+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "dd1135c9b674",
+      "title": "その他,2027年版EDINETタクソノミについて公表しました。",
+      "url": "https://www.fsa.go.jp/search/20261211.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T19:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "dbfb9568a8db",
+      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+      "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T11:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "988f5d892611",
+      "title": "「貸出約定平均金利の推移」における一部系列の更新取止めについて",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261211a.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T08:50+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "a98370292e0e",
@@ -491,31 +540,6 @@
       "importance": 1
     },
     {
-      "id": "5fafd34657c3",
-      "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/bis/20261207/20261207.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-08T02:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "75530300b352",
-      "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する職員）",
-      "url": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-15/ginnsyou-15.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-07T20:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "0647c5b2f0d4",
       "title": "バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」の公表について",
       "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
@@ -587,19 +611,6 @@
       "sourceType": "一次情報",
       "published": "2026-12-07T08:50+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "4a1783d0d781",
-      "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
-      "url": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-04T08:50+09:00",
-      "categories": [
-        "証券・市場",
         "政策・統計"
       ],
       "importance": 1
