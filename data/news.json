@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T03:18+09:00",
-  "count": 51,
+  "updatedAt": "2026-12-14T17:10+09:00",
+  "count": 48,
   "errors": [
     "経済産業省"
   ],
@@ -32,9 +32,9 @@
       "importance": 2
     },
     {
-      "id": "ffacb3becd2d",
+      "id": "b8aae9811d5b",
       "title": "企業物価指数（11月）",
-      "url": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-10T08:50+09:00",
@@ -81,6 +81,68 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "2d7a0ac95c5f",
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月４日）：金融庁",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261204-1.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-14T20:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "171e089b69bb",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-14T17:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "aaa5fa3271e5",
+      "title": "営業毎旬報告（12月10日現在）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-14T10:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "2cc834299459",
+      "title": "短観（12月）＜概要、要旨＞",
+      "url": "https://www.boj.or.jp/statistics/tk/tankan12a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-14T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "80511f976ed0",
+      "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-12T01:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "bd1177ba4cbd",
@@ -144,9 +206,9 @@
       "importance": 1
     },
     {
-      "id": "1f88c1bedf2f",
+      "id": "134e54d33bb2",
       "title": "通貨及び金融の調節に関する報告書",
-      "url": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-11T14:00+09:00",
@@ -156,9 +218,9 @@
       "importance": 1
     },
     {
-      "id": "dbfb9568a8db",
+      "id": "dfd76481fd15",
       "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
-      "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+      "url": "https://www.boj.or.jp/research/brp/rer/rerb261211.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-11T11:00+09:00",
@@ -281,9 +343,9 @@
       "importance": 1
     },
     {
-      "id": "8151ecdde062",
+      "id": "7da654e7eb27",
       "title": "フェイルの発生状況（11月）",
-      "url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+      "url": "https://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-10T16:30+09:00",
@@ -355,9 +417,9 @@
       "importance": 1
     },
     {
-      "id": "f013655b35ab",
+      "id": "3858b168bcb3",
       "title": "（論文）金融研究所DPSの掲載について",
-      "url": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+      "url": "https://www.boj.or.jp/research/imes/dps/dps261210.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-10T11:00+09:00",
@@ -391,9 +453,9 @@
       "importance": 1
     },
     {
-      "id": "362768d36b37",
+      "id": "2f74ee1270a3",
       "title": "マネーストック（11月）",
-      "url": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+      "url": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-09T08:50+09:00",
@@ -440,33 +502,9 @@
       "importance": 1
     },
     {
-      "id": "21a9e2c7cc37",
-      "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-09T00:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "aa4b45770e15",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月１日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261201-1.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-08T19:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "4d324e82458e",
+      "id": "4bbc92d8ebff",
       "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
-      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
+      "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-08T17:00+09:00",
@@ -489,9 +527,9 @@
       "importance": 1
     },
     {
-      "id": "a341e4b2f83e",
+      "id": "d8c0f533daa0",
       "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
-      "url": "http://www.boj.or.jp/about/organization/notice/index.htm",
+      "url": "https://www.boj.or.jp/about/organization/notice/index.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-08T10:00+09:00",
@@ -538,9 +576,9 @@
       "importance": 1
     },
     {
-      "id": "b1bb46af8417",
+      "id": "8fcaa8694610",
       "title": "貸出・預金動向（11月）",
-      "url": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
+      "url": "https://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-08T08:50+09:00",
@@ -559,82 +597,6 @@
       "published": "2026-12-08T08:50+09:00",
       "categories": [
         "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "0647c5b2f0d4",
-      "title": "バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」の公表について",
-      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-07T17:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "64e324b78dd6",
-      "title": "コール市場残高（11月）",
-      "url": "http://www.boj.or.jp/statistics/market/short/call/call.xlsx",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-07T15:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "98534e3926dc",
-      "title": "消費活動指数",
-      "url": "http://www.boj.or.jp/research/research_data/cai/index.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-07T14:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "551b0f9e3129",
-      "title": "マネタリーベースと日本銀行の取引（11月）",
-      "url": "http://www.boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-07T08:50+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "761a9fa85f60",
-      "title": "日本銀行の対政府取引（11月）",
-      "url": "http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-07T08:50+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c09487287342",
-      "title": "オペレーション（11月）",
-      "url": "http://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-07T08:50+09:00",
-      "categories": [
         "政策・統計"
       ],
       "importance": 1
