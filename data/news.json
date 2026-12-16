@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T10:28+09:00",
-  "count": 46,
+  "updatedAt": "2026-12-16T21:49+09:00",
+  "count": 49,
   "errors": [
     "経済産業省"
   ],
@@ -19,6 +19,19 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "12d2f75b8ec8",
+      "title": "外国為替市況（12月16日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261216.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-16T17:50+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "613d2b811e9a",
@@ -124,17 +137,54 @@
       "importance": 2
     },
     {
-      "id": "8c3acfbeb0ea",
-      "title": "外国為替市況（12月9日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261209.pdf",
-      "source": "日本銀行 統計",
+      "id": "ca00e1588f4b",
+      "title": "業態別の日銀当座預金残高（11月）",
+      "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
+      "source": "日本銀行",
       "sourceType": "一次情報",
-      "published": "2026-12-09T17:40+09:00",
+      "published": "2026-12-16T17:00+09:00",
       "categories": [
-        "証券・市場",
+        "銀行・金利",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
+    },
+    {
+      "id": "b71fb4490a5f",
+      "title": "第504回消費者委員会本会議【12月23日開催】",
+      "url": "https://www.cao.go.jp/consumer/iinkai/2026/504/kaisai/index.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-16T15:21+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "035fdc8e432d",
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "url": "http://www.boj.or.jp/about/release_2026/rel261216a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-16T14:05+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "361332f42c84",
+      "title": "本店見学案内担当者の募集について",
+      "url": "http://www.boj.or.jp/about/recruit/rec261216a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-16T11:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "7181ea28b876",
@@ -561,18 +611,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-10T11:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "142c1ba84a72",
-      "title": "法人企業景気予測調査（令和8年10-12月期）",
-      "url": "https://www.esri.cao.go.jp/jp/stat/hojin/menu_hojin.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-10T08:22+09:00",
       "categories": [
         "政策・統計"
       ],
