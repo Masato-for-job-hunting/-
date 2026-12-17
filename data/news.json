@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-17T06:36+09:00",
+  "updatedAt": "2026-12-17T10:54+09:00",
   "count": 49,
   "errors": [
+    "NHK 経済",
     "経済産業省"
   ],
   "items": [
@@ -125,16 +126,77 @@
       "importance": 2
     },
     {
-      "id": "ffacb3becd2d",
-      "title": "企業物価指数（11月）",
-      "url": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "source": "日本銀行",
+      "id": "be316dccd707",
+      "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
+      "url": "https://www.fsa.go.jp/access/index.html",
+      "source": "金融庁",
       "sourceType": "一次情報",
-      "published": "2026-12-10T08:50+09:00",
+      "published": "2026-12-17T19:30+09:00",
       "categories": [
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
+    },
+    {
+      "id": "26312da3c93b",
+      "title": "「AI等の健全な利活用の推進に関する研究会」（第２回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-17T19:00+09:00",
+      "categories": [
+        "IT・通信",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "33e2a287c788",
+      "title": "資金循環統計（速報）（2026年第3四半期）",
+      "url": "http://www.boj.or.jp/statistics/sj/sj.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-17T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "0fcba7a3bd76",
+      "title": "国際関係,金融安定理事会による「2026年ノンバンク金融仲介に係るグローバル・モニタリングレポート」について公表しました。",
+      "url": "https://www.fsa.go.jp/inter/fsf/20261216/20261216.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-17T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "3dcc12ec9150",
+      "title": "基幹インフラ制度における手続きについて更新しました。",
+      "url": "https://www.fsa.go.jp/common/shinsei/economicsecurity/infrastructure.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-17T00:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "7d1646ae789a",
+      "title": "採用,職員を募集しています。（金融モニタリング業務に従事する専門調査員（非常勤職員））",
+      "url": "https://www.fsa.go.jp/common/recruit/r8/shiho-04/shiho-04.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-16T23:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "ca00e1588f4b",
@@ -359,42 +421,6 @@
       "importance": 1
     },
     {
-      "id": "ca25a79db971",
-      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第７回）議事録について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/gijiroku/20261118.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-15T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "830afd4b58a1",
-      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-15T01:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "2d7a0ac95c5f",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月４日）：金融庁",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261204-1.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-14T20:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "c8605a9dd016",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
@@ -427,30 +453,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-14T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "80511f976ed0",
-      "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
-      "url": "https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-12T01:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "bd1177ba4cbd",
-      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-12T00:00+09:00",
       "categories": [
         "政策・統計"
       ],
