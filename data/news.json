@@ -1,8 +1,7 @@
 {
-  "updatedAt": "2026-12-18T04:54+09:00",
-  "count": 41,
+  "updatedAt": "2026-12-18T08:28+09:00",
+  "count": 48,
   "errors": [
-    "日本銀行",
     "経済産業省"
   ],
   "items": [
@@ -151,6 +150,18 @@
       "importance": 1
     },
     {
+      "id": "049732c16602",
+      "title": "実質輸出入の動向",
+      "url": "http://www.boj.or.jp/research/research_data/reri/index.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-17T16:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
       "id": "a741375bafa4",
       "title": "食品安全委員会（第1046回）の開催について【12月22日開催】",
       "url": "https://www.fsc.go.jp/iinkai_annai/annai/annai1046.html",
@@ -216,7 +227,7 @@
       "id": "33e2a287c788",
       "title": "資金循環統計（速報）（2026年第3四半期）",
       "url": "http://www.boj.or.jp/statistics/sj/sj.htm",
-      "source": "日本銀行 統計",
+      "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-17T08:50+09:00",
       "categories": [
@@ -264,7 +275,7 @@
       "id": "ca00e1588f4b",
       "title": "業態別の日銀当座預金残高（11月）",
       "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-      "source": "日本銀行 統計",
+      "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-16T17:00+09:00",
       "categories": [
@@ -280,6 +291,31 @@
       "source": "内閣府",
       "sourceType": "一次情報",
       "published": "2026-12-16T15:21+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "035fdc8e432d",
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "url": "http://www.boj.or.jp/about/release_2026/rel261216a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-16T14:05+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "361332f42c84",
+      "title": "本店見学案内担当者の募集について",
+      "url": "http://www.boj.or.jp/about/recruit/rec261216a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-16T11:00+09:00",
       "categories": [
         "政策・統計"
       ],
@@ -384,6 +420,32 @@
       "importance": 1
     },
     {
+      "id": "994a40a0c5b9",
+      "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
+      "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-15T17:00+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "4351aab4bce9",
+      "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
+      "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-15T17:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
       "id": "7044fd3efa1f",
       "title": "2026年（令和8年）科学技術研究調査結果",
       "url": "https://www.stat.go.jp/data/kagaku/kekka/index.html",
@@ -411,7 +473,7 @@
       "id": "c55c139ac658",
       "title": "短観（12月）＜調査全容＞",
       "url": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
-      "source": "日本銀行 統計",
+      "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-15T08:50+09:00",
       "categories": [
@@ -435,7 +497,7 @@
       "id": "c8605a9dd016",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "source": "日本銀行 統計",
+      "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-14T17:00+09:00",
       "categories": [
@@ -449,7 +511,7 @@
       "id": "818faad45f7e",
       "title": "営業毎旬報告（12月10日現在）",
       "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
-      "source": "日本銀行 統計",
+      "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-14T10:00+09:00",
       "categories": [
@@ -461,7 +523,7 @@
       "id": "4ca7968eac0a",
       "title": "短観（12月）＜概要、要旨＞",
       "url": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
-      "source": "日本銀行 統計",
+      "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-14T08:50+09:00",
       "categories": [
@@ -490,6 +552,30 @@
       "published": "2026-12-11T15:57+09:00",
       "categories": [
         "IT・通信",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "1f88c1bedf2f",
+      "title": "通貨及び金融の調節に関する報告書",
+      "url": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T14:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "dbfb9568a8db",
+      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+      "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-11T11:00+09:00",
+      "categories": [
         "政策・統計"
       ],
       "importance": 1
