@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-18T08:28+09:00",
-  "count": 48,
+  "updatedAt": "2026-12-18T11:38+09:00",
+  "count": 50,
   "errors": [
+    "NHK 経済",
     "経済産業省"
   ],
   "items": [
@@ -19,6 +20,43 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "1f9e94ef6ca1",
+      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
+      "url": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-18T09:00+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "98324f633120",
+      "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）",
+      "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-18T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "32aecdc5797a",
+      "title": "小売物価統計調査 主要品目の都市別小売価格（2026年11月分）",
+      "url": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-18T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "6d30582109a7",
@@ -123,6 +161,30 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "77ec3e034c14",
+      "title": "総裁記者会見ライブ配信（12月18日15時30分予定）",
+      "url": "http://www.boj.or.jp/about/release/sousailive.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-18T09:30+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "352f0545248b",
+      "title": "報告省令レート（1月分）",
+      "url": "http://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-18T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "be316dccd707",
@@ -564,43 +626,6 @@
       "sourceType": "一次情報",
       "published": "2026-12-11T14:00+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "dbfb9568a8db",
-      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
-      "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-11T11:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "89c704be55be",
-      "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい（PDF：125KB）",
-      "url": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf",
-      "source": "総務省統計局",
-      "sourceType": "一次情報",
-      "published": "2026-12-11T09:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "988f5d892611",
-      "title": "「貸出約定平均金利の推移」における一部系列の更新取止めについて",
-      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261211a.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-11T08:50+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 1
