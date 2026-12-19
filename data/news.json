@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-19T13:44+09:00",
-  "count": 53,
+  "updatedAt": "2026-12-19T19:34+09:00",
+  "count": 47,
   "errors": [
+    "日本銀行 統計",
     "経済産業省"
   ],
   "items": [
@@ -33,19 +34,6 @@
         "政策・統計"
       ],
       "importance": 3
-    },
-    {
-      "id": "867f8fbeb4ac",
-      "title": "外国為替市況（12月18日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261218.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-18T17:40+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
     },
     {
       "id": "1f9e94ef6ca1",
@@ -85,32 +73,6 @@
       "importance": 2
     },
     {
-      "id": "6d30582109a7",
-      "title": "外国為替市況（12月17日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261217.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T17:45+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "12d2f75b8ec8",
-      "title": "外国為替市況（12月16日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261216.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T17:50+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
       "id": "613d2b811e9a",
       "title": "地域銀行の令和８年９月期決算の概要について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215/20261215.html",
@@ -138,19 +100,6 @@
       "importance": 2
     },
     {
-      "id": "89d3bf53433a",
-      "title": "外国為替市況（12月15日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-15T17:40+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
       "id": "7ee526fb2455",
       "title": "2020年（令和2年）基準支出側GDP系列簡易遡及（1980年～1993年）",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/r2_retroactive/r2kani_top.html",
@@ -158,19 +107,6 @@
       "sourceType": "一次情報",
       "published": "2026-12-15T11:39+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "6323e0725cbe",
-      "title": "外国為替市況（12月14日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-14T17:40+09:00",
-      "categories": [
-        "証券・市場",
         "政策・統計"
       ],
       "importance": 2
@@ -454,18 +390,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-16T11:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "7181ea28b876",
-      "title": "長・短期プライムレート（主要行）の推移",
-      "url": "http://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T09:00+09:00",
       "categories": [
         "政策・統計"
       ],
