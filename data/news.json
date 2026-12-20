@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:20+09:00",
+  "updatedAt": "2026-12-20T15:57+09:00",
   "count": 53,
   "errors": [
     "経済産業省"
@@ -111,33 +111,6 @@
       "importance": 2
     },
     {
-      "id": "613d2b811e9a",
-      "title": "地域銀行の令和８年９月期決算の概要について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215/20261215.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T00:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "企業戦略",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "865e9bc6a37f",
-      "title": "主要行等の令和８年９月期決算の概要について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215-1/20261215.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T00:00+09:00",
-      "categories": [
-        "企業戦略",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
       "id": "89d3bf53433a",
       "title": "外国為替市況（12月15日）",
       "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf",
@@ -174,6 +147,54 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "f00cd8e136ef",
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/shiryou/20261221.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-19T04:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "7765e29a3295",
+      "title": "その他,「諸外国のプライベートデットの実態に関する調査」報告書について公表しました。",
+      "url": "https://www.fsa.go.jp/common/about/research/20261218-2/20261218.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-19T03:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "68f7a2f510ac",
+      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第４回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261218.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-19T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "ef4ca9d56c60",
+      "title": "その他,「ウェルスマネジメントサービスの提供に向けた環境整備に関する調査」報告書について公表しました。",
+      "url": "https://www.fsa.go.jp/common/about/research/20261218/20261218.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-19T01:30+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "e476cdfe2565",
@@ -546,18 +567,6 @@
       "importance": 1
     },
     {
-      "id": "8f2b0e53fde2",
-      "title": "令和８年犯収法改正に係る規則（案）に対するパブリックコメントの実施について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-15T21:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "994a40a0c5b9",
       "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
       "url": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
@@ -614,18 +623,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-15T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "2bff6000ba8a",
-      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）の開催について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/singi/20261221.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-15T02:00+09:00",
       "categories": [
         "政策・統計"
       ],
