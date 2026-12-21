@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T09:39+09:00",
-  "count": 54,
+  "updatedAt": "2026-12-21T16:02+09:00",
+  "count": 58,
   "errors": [
     "経済産業省"
   ],
@@ -124,18 +124,6 @@
       "importance": 2
     },
     {
-      "id": "7ee526fb2455",
-      "title": "2020年（令和2年）基準支出側GDP系列簡易遡及（1980年～1993年）",
-      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/r2_retroactive/r2kani_top.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-15T11:39+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
       "id": "6323e0725cbe",
       "title": "外国為替市況（12月14日）",
       "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
@@ -147,6 +135,102 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "fd8b9e6bfe74",
+      "title": "第30回規制改革推進会議",
+      "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/committee/261218/agenda.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T15:04+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "4a26fb42743e",
+      "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
+      "url": "http://www.boj.or.jp/about/recruit/rec261221a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T15:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "77d2318bff16",
+      "title": "【記者会見】植田総裁（12月18日分）",
+      "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T14:10+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "79747ac09afe",
+      "title": "（金研ニュースレター）Economics of Payments XV conference",
+      "url": "http://www.boj.or.jp/about/release_2026/rel261221a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T13:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a8374338f096",
+      "title": "（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡",
+      "url": "http://www.boj.or.jp/research/imes/dps/dps261221b.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T11:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "cffe40d63627",
+      "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
+      "url": "http://www.boj.or.jp/research/imes/dps/dps261221a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T11:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "e3475f4fedde",
+      "title": "人口推計（2026年（令和8年）12月報）",
+      "url": "https://www.stat.go.jp/data/jinsui/new.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "6236673170f1",
+      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年12月号",
+      "url": "https://www.stat.go.jp/info/t-news/index.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "f57e49a8ea9f",
@@ -253,32 +337,6 @@
       "published": "2026-12-18T15:20+09:00",
       "categories": [
         "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "9c2b5114a97f",
-      "title": "金融市場調節方針の変更について",
-      "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-18T12:40+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "ed7a99556afa",
-      "title": "「補完当座預金制度基本要領」の一部改正について",
-      "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-18T12:08+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 1
@@ -662,18 +720,6 @@
       "categories": [
         "銀行・金利",
         "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "818faad45f7e",
-      "title": "営業毎旬報告（12月10日現在）",
-      "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-14T10:00+09:00",
-      "categories": [
         "政策・統計"
       ],
       "importance": 1
