@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T16:02+09:00",
-  "count": 58,
+  "updatedAt": "2026-12-22T01:45+09:00",
+  "count": 57,
   "errors": [
     "経済産業省"
   ],
@@ -33,6 +33,19 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "76745174283f",
+      "title": "外国為替市況（12月21日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261221.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T17:40+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "867f8fbeb4ac",
@@ -124,17 +137,16 @@
       "importance": 2
     },
     {
-      "id": "6323e0725cbe",
-      "title": "外国為替市況（12月14日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
-      "source": "日本銀行 統計",
+      "id": "45335e23d624",
+      "title": "月例経済報告（12月）",
+      "url": "https://www5.cao.go.jp/keizai3/getsurei/getsurei-index.html",
+      "source": "内閣府",
       "sourceType": "一次情報",
-      "published": "2026-12-14T17:40+09:00",
+      "published": "2026-12-21T17:16+09:00",
       "categories": [
-        "証券・市場",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "fd8b9e6bfe74",
@@ -575,18 +587,6 @@
       "importance": 1
     },
     {
-      "id": "3fd761b7f6a4",
-      "title": "機械受注統計調査報告（令和8年10月実績）",
-      "url": "https://www.esri.cao.go.jp/jp/stat/juchu/juchu.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T08:27+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "c6cce4fcc48d",
       "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
       "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
@@ -706,20 +706,6 @@
       "sourceType": "一次情報",
       "published": "2026-12-15T08:50+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c8605a9dd016",
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-14T17:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "証券・市場",
         "政策・統計"
       ],
       "importance": 1
