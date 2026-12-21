@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T06:21+09:00",
-  "count": 53,
+  "updatedAt": "2026-12-21T09:39+09:00",
+  "count": 54,
   "errors": [
     "経済産業省"
   ],
@@ -147,6 +147,30 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "f57e49a8ea9f",
+      "title": "サービス産業動態統計調査（2026年（令和8年）10月分速報、2026年（令和8年）7月分確報）",
+      "url": "https://www.stat.go.jp/data/mbss/kekka.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "ac9ae34451b3",
+      "title": "FSBレポ統計の日本分集計結果",
+      "url": "http://www.boj.or.jp/statistics/bis/repo/index.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "f00cd8e136ef",
@@ -649,18 +673,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-14T10:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "4ca7968eac0a",
-      "title": "短観（12月）＜概要、要旨＞",
-      "url": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-14T08:50+09:00",
       "categories": [
         "政策・統計"
       ],
