@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T20:20+09:00",
-  "count": 57,
+  "updatedAt": "2026-12-23T03:10+09:00",
+  "count": 51,
   "errors": [
     "経済産業省"
   ],
@@ -15,21 +15,6 @@
       "categories": [
         "銀行・金利",
         "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "7ab1ef610992",
-      "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
-      "url": "https://www.fsa.go.jp/news/r8/hoken/20261215/20261215.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T02:00+09:00",
-      "categories": [
-        "証券・市場",
-        "企業戦略",
-        "IT・通信",
         "政策・統計"
       ],
       "importance": 3
@@ -646,68 +631,6 @@
       "sourceType": "一次情報",
       "published": "2026-12-16T09:00+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "c6cce4fcc48d",
-      "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "e3b5bcb263c4",
-      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」報告について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a965486c1a72",
-      "title": "金融審議会「保険制度ワーキング・グループ」報告について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215-2.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "e1f8251ce38d",
-      "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/bis/20261215/20261215.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T02:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "f48323179c6e",
-      "title": "国際関係,金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/fsf/20261215/20261215.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T02:00+09:00",
-      "categories": [
-        "証券・市場",
         "政策・統計"
       ],
       "importance": 1
