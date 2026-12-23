@@ -1,10 +1,22 @@
 {
-  "updatedAt": "2026-12-23T12:32+09:00",
-  "count": 58,
+  "updatedAt": "2026-12-23T19:44+09:00",
+  "count": 59,
   "errors": [
     "経済産業省"
   ],
   "items": [
+    {
+      "id": "d8f2ce5146ba",
+      "title": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/shouken/20261223/20261223.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T00:30+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 3
+    },
     {
       "id": "1191ff0c5848",
       "title": "金融政策決定会合議事要旨（10月29、30日開催分）",
@@ -46,6 +58,19 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "7300468e7b9c",
+      "title": "外国為替市況（12月23日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T17:40+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "1cdf5d567cbf",
@@ -149,17 +174,28 @@
       "importance": 2
     },
     {
-      "id": "12d2f75b8ec8",
-      "title": "外国為替市況（12月16日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261216.pdf",
-      "source": "日本銀行 統計",
+      "id": "0c3c2708aea5",
+      "title": "「監査基準の改訂に関する意見書」について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
+      "source": "金融庁",
       "sourceType": "一次情報",
-      "published": "2026-12-16T17:50+09:00",
+      "published": "2026-12-24T02:00+09:00",
       "categories": [
-        "証券・市場",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
+    },
+    {
+      "id": "d8e666dafc4c",
+      "title": "「サステナビリティ情報の保証業務に関する基準、品質管理に関する基準及び倫理・独立性に関する基準の設定に係る意見書」について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261223-4/20261223-4.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "add4359a08c0",
@@ -168,6 +204,30 @@
       "source": "金融庁",
       "sourceType": "一次情報",
       "published": "2026-12-23T19:30+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "512743f856bc",
+      "title": "時系列統計データ検索サイトにおける統計の掲載時刻変更について",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261223a.htm",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T14:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a757a7e3e238",
+      "title": "「2025年経済構造実態調査」四次集計結果 産業横断調査（企業等に関する集計及び事業所に関する集計）",
+      "url": "https://www.stat.go.jp/data/kkj/kekka/index.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T09:00+09:00",
       "categories": [
         "政策・統計"
       ],
@@ -216,6 +276,18 @@
       "source": "金融庁",
       "sourceType": "一次情報",
       "published": "2026-12-23T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "3344c5a63560",
+      "title": "第71回国家戦略特別区域諮問会議",
+      "url": "https://www.chisou.go.jp/tiiki/kokusentoc/shimonkaigi.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-22T17:26+09:00",
       "categories": [
         "政策・統計"
       ],
@@ -527,42 +599,6 @@
       "importance": 1
     },
     {
-      "id": "7765e29a3295",
-      "title": "その他,「諸外国のプライベートデットの実態に関する調査」報告書について公表しました。",
-      "url": "https://www.fsa.go.jp/common/about/research/20261218-2/20261218.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-19T03:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "68f7a2f510ac",
-      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第４回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261218.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-19T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "ef4ca9d56c60",
-      "title": "その他,「ウェルスマネジメントサービスの提供に向けた環境整備に関する調査」報告書について公表しました。",
-      "url": "https://www.fsa.go.jp/common/about/research/20261218/20261218.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-19T01:30+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "e476cdfe2565",
       "title": "社会意識に関する世論調査",
       "url": "https://survey.gov-online.go.jp",
@@ -686,18 +722,6 @@
       "importance": 1
     },
     {
-      "id": "1f4a71cd549e",
-      "title": "微生物・ウイルス専門調査会（第102回）の開催について【12月25日開催】",
-      "url": "https://www.fsc.go.jp/senmon/biseibutu_virus/annai/biseibutu-virus_annai_102.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T14:27+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "33e2a287c788",
       "title": "資金循環統計（速報）（2026年第3四半期）",
       "url": "http://www.boj.or.jp/statistics/sj/sj.htm",
@@ -705,19 +729,6 @@
       "sourceType": "一次情報",
       "published": "2026-12-17T08:50+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "ca00e1588f4b",
-      "title": "業態別の日銀当座預金残高（11月）",
-      "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T17:00+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 1
