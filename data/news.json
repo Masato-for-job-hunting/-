@@ -1,10 +1,38 @@
 {
-  "updatedAt": "2026-12-23T08:28+09:00",
-  "count": 51,
+  "updatedAt": "2026-12-23T12:32+09:00",
+  "count": 58,
   "errors": [
     "経済産業省"
   ],
   "items": [
+    {
+      "id": "1191ff0c5848",
+      "title": "金融政策決定会合議事要旨（10月29、30日開催分）",
+      "url": "http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T08:50+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d8633cd3ba8a",
+      "title": "銀行の合併認可について（株式会社荘内銀行・株式会社北都銀行）公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261222/20261222.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T00:30+09:00",
+      "categories": [
+        "銀行・金利",
+        "証券・市場",
+        "企業戦略",
+        "政策・統計"
+      ],
+      "importance": 3
+    },
     {
       "id": "5df3ff7d7d83",
       "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
@@ -134,6 +162,66 @@
       "importance": 2
     },
     {
+      "id": "add4359a08c0",
+      "title": "「令和8年熊本地震復興支援投資事業有限責任組合」の設立等について公表しました。",
+      "url": "https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T19:30+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "3e360f77ea75",
+      "title": "BIS国際資金取引統計および国際与信統計の日本分集計結果",
+      "url": "http://www.boj.or.jp/statistics/bis/ibs/index.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "ef5d53d0b5a8",
+      "title": "「BIS国際資金取引統計および国際与信統計の日本分集計結果」の訂正について",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261223b.htm",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "ee80a804c089",
+      "title": "警察庁と金融庁による局長級会合（第3回）の開催について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261222-2/20261222-2.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T03:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "2a8ef779274f",
+      "title": "ウリ信用組合に係る検査忌避等の告発について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261222-3/20261222-3.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-23T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
       "id": "9efd5917e045",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
@@ -204,6 +292,91 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-22T10:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "b8440d41f85a",
+      "title": "「株式市場構造の在り方に関する有識者会議」（第２回）議事次第について公表しました。",
+      "url": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/shiryou/20261221.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-22T03:00+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "2b2489dee373",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください！",
+      "url": "https://www.fsa.go.jp/receipt/toushisagi_koukoku/chuui.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-22T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "65b01830886c",
+      "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令（案）」等に対するパブリックコメントの実施について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261221.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-22T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "55cd51fe7516",
+      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について更新しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-22T01:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "d5aa4ff59927",
+      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in津」の開催について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261221/20261221.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-22T01:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "7845b0632b1a",
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月８日）について掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261208-1.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T19:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "ce355750c9ca",
+      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月11日）について掲載しました。",
+      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261211-1.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-21T19:00+09:00",
       "categories": [
         "政策・統計"
       ],
@@ -451,31 +624,6 @@
       "importance": 1
     },
     {
-      "id": "be316dccd707",
-      "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
-      "url": "https://www.fsa.go.jp/access/index.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T19:30+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "26312da3c93b",
-      "title": "「AI等の健全な利活用の推進に関する研究会」（第２回）議事次第について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T19:00+09:00",
-      "categories": [
-        "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "049732c16602",
       "title": "実質輸出入の動向",
       "url": "http://www.boj.or.jp/research/research_data/reri/index.htm",
@@ -562,75 +710,14 @@
       "importance": 1
     },
     {
-      "id": "0fcba7a3bd76",
-      "title": "国際関係,金融安定理事会による「2026年ノンバンク金融仲介に係るグローバル・モニタリングレポート」について公表しました。",
-      "url": "https://www.fsa.go.jp/inter/fsf/20261216/20261216.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "3dcc12ec9150",
-      "title": "基幹インフラ制度における手続きについて更新しました。",
-      "url": "https://www.fsa.go.jp/common/shinsei/economicsecurity/infrastructure.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T00:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "7d1646ae789a",
-      "title": "採用,職員を募集しています。（金融モニタリング業務に従事する専門調査員（非常勤職員））",
-      "url": "https://www.fsa.go.jp/common/recruit/r8/shiho-04/shiho-04.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T23:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "ca00e1588f4b",
       "title": "業態別の日銀当座預金残高（11月）",
       "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-16T17:00+09:00",
       "categories": [
         "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "035fdc8e432d",
-      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
-      "url": "http://www.boj.or.jp/about/release_2026/rel261216a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T14:05+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "7181ea28b876",
-      "title": "長・短期プライムレート（主要行）の推移",
-      "url": "http://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-16T09:00+09:00",
-      "categories": [
         "政策・統計"
       ],
       "importance": 1
