@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T12:06+09:00",
-  "count": 59,
+  "updatedAt": "2026-12-24T19:06+09:00",
+  "count": 62,
   "errors": [
     "経済産業省"
   ],
@@ -46,18 +46,17 @@
       "importance": 3
     },
     {
-      "id": "5df3ff7d7d83",
-      "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
-      "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-      "source": "日本銀行",
+      "id": "ae7f24d6fcc0",
+      "title": "外国為替市況（12月24日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
-      "published": "2026-12-18T11:53+09:00",
+      "published": "2026-12-24T17:40+09:00",
       "categories": [
-        "銀行・金利",
         "証券・市場",
         "政策・統計"
       ],
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "7300468e7b9c",
@@ -124,19 +123,6 @@
       "importance": 2
     },
     {
-      "id": "1f9e94ef6ca1",
-      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
-      "url": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-18T09:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
       "id": "98324f633120",
       "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）",
       "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
@@ -161,17 +147,143 @@
       "importance": 2
     },
     {
-      "id": "6d30582109a7",
-      "title": "外国為替市況（12月17日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261217.pdf",
-      "source": "日本銀行 統計",
+      "id": "452e1ffff9f1",
+      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+      "url": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+      "source": "日本銀行",
       "sourceType": "一次情報",
-      "published": "2026-12-17T17:45+09:00",
+      "published": "2026-12-24T16:00+09:00",
       "categories": [
         "証券・市場",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
+    },
+    {
+      "id": "a3aa04361fb5",
+      "title": "人工知能（AI）技術の利用と消費者問題に関する専門調査会報告書【12月22日付】",
+      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/houkoku/202612_ai_houkoku.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T15:21+09:00",
+      "categories": [
+        "IT・通信",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "d8f155ee70ee",
+      "title": "人工知能（AI）技術の利用と消費者問題に関する消費者委員会意見【12月23日付】",
+      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/1223_iken.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T15:21+09:00",
+      "categories": [
+        "IT・通信",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a3f6ebf69142",
+      "title": "第504回消費者委員会本会議【12月23日開催】",
+      "url": "https://www.cao.go.jp/consumer/iinkai/2026/504/shiryou/index.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T15:21+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "6e9793a8d193",
+      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T15:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "1fbd4ddc6451",
+      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224a.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T15:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "5676e4ac6f64",
+      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224b.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T15:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "51bd769d66a9",
+      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
+      "url": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T15:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "b776a7424351",
+      "title": "農薬第二専門調査会（第57回）の開催について（非公開）【1月7日開催】",
+      "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai2_senmon_57.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T14:42+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "7d41f6243fde",
+      "title": "景気動向指数（令和8年10月分速報からの改訂状況）",
+      "url": "https://www.esri.cao.go.jp/jp/stat/di/di.html",
+      "source": "内閣府",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T13:42+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "35f1190be281",
+      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
+      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T12:47+09:00",
+      "categories": [
+        "IT・通信",
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "8052ef6ca08a",
@@ -194,6 +306,30 @@
       "published": "2026-12-24T10:00+09:00",
       "categories": [
         "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "ced7a7c6bea9",
+      "title": "住民基本台帳人口移動報告 2026年（令和8年）11月分",
+      "url": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T09:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "4cfff718ceb4",
+      "title": "統計Today No.213 実質消費のパラドックス ～ 統計数値から読み解く消費の実態 ～（PDF：655KB）",
+      "url": "https://www.stat.go.jp/info/today/pdf/213.pdf",
+      "source": "総務省統計局",
+      "sourceType": "一次情報",
+      "published": "2026-12-24T09:00+09:00",
+      "categories": [
         "政策・統計"
       ],
       "importance": 1
@@ -564,18 +700,6 @@
       "importance": 1
     },
     {
-      "id": "cffe40d63627",
-      "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
-      "url": "http://www.boj.or.jp/research/imes/dps/dps261221a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-21T11:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "e3475f4fedde",
       "title": "人口推計（2026年（令和8年）12月報）",
       "url": "https://www.stat.go.jp/data/jinsui/new.html",
@@ -615,7 +739,7 @@
       "id": "ac9ae34451b3",
       "title": "FSBレポ統計の日本分集計結果",
       "url": "http://www.boj.or.jp/statistics/bis/repo/index.htm",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-21T08:50+09:00",
       "categories": [
@@ -636,98 +760,12 @@
       "importance": 1
     },
     {
-      "id": "e476cdfe2565",
-      "title": "社会意識に関する世論調査",
-      "url": "https://survey.gov-online.go.jp",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-18T16:51+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "0fbf6199f3b8",
-      "title": "総裁記者会見（12月18日）動画の配信開始",
-      "url": "http://www.boj.or.jp/about/release/sousaidouga.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-18T16:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "6a8ed4b3a60b",
-      "title": "第17回人工知能（AI）技術の利用と消費者問題に関する専門調査会【12月17日開催】",
-      "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/017/shiryou/index.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-18T15:20+09:00",
-      "categories": [
-        "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "352f0545248b",
-      "title": "報告省令レート（1月分）",
-      "url": "http://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-18T09:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "8e650d87353d",
       "title": "令和7年国勢調査 移動人口の男女・年齢等集計結果",
       "url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
       "source": "総務省統計局",
       "sourceType": "一次情報",
       "published": "2026-12-18T09:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a741375bafa4",
-      "title": "食品安全委員会（第1046回）の開催について【12月22日開催】",
-      "url": "https://www.fsc.go.jp/iinkai_annai/annai/annai1046.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T14:27+09:00",
-      "categories": [
-        "メーカー",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "3572b11337f8",
-      "title": "農薬第五専門調査会（第53回）の開催について（非公開）【12月24日開催】",
-      "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai5_senmon_53.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T14:27+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "097df81f89cd",
-      "title": "プリオン専門調査会（第144回）の開催について【12月24日開催】",
-      "url": "https://www.fsc.go.jp/senmon/prion/annai/prion_annai_144.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-17T14:27+09:00",
       "categories": [
         "政策・統計"
       ],
