@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27T08:29+09:00",
+  "updatedAt": "2026-12-27T11:45+09:00",
   "count": 65,
   "errors": [
     "経済産業省"
   ],
   "items": [
     {
-      "id": "08145c8c9932",
+      "id": "1191ff0c5848",
       "title": "金融政策決定会合議事要旨（10月29、30日開催分）",
-      "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "url": "http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-23T08:50+09:00",
@@ -32,9 +32,9 @@
       "importance": 2
     },
     {
-      "id": "e094e9c57d49",
+      "id": "28a2a32372d8",
       "title": "（論文）企業物価指数・2025年基準改定の最終案",
-      "url": "https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
+      "url": "http://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-25T14:00+09:00",
@@ -301,9 +301,9 @@
       "importance": 1
     },
     {
-      "id": "2e470ae4a102",
+      "id": "8726e177092d",
       "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
-      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-25T17:00+09:00",
@@ -339,9 +339,9 @@
       "importance": 1
     },
     {
-      "id": "0c3fb34981d5",
+      "id": "da10d5696c80",
       "title": "国債市場の流動性指標（11月）",
-      "url": "https://www.boj.or.jp/paym/bond/ryudo.pdf",
+      "url": "http://www.boj.or.jp/paym/bond/ryudo.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-25T16:00+09:00",
@@ -352,9 +352,9 @@
       "importance": 1
     },
     {
-      "id": "a77908279d3c",
+      "id": "4eaaab376b09",
       "title": "【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）",
-      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm",
+      "url": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-25T14:00+09:00",
@@ -364,9 +364,9 @@
       "importance": 1
     },
     {
-      "id": "d96d9e2229a6",
+      "id": "e0ee22ef2e88",
       "title": "【地域の底力】北海道函館市（広報誌「にちぎん」No.88 2026年冬号）",
-      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm",
+      "url": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-25T14:00+09:00",
@@ -376,9 +376,9 @@
       "importance": 1
     },
     {
-      "id": "28a458964024",
+      "id": "484f235e2a1d",
       "title": "【インタビュー】特殊メイクアップアーティスト、株式会社メイクアップディメンションズ代表取締役 江川悦子氏（広報誌「にちぎん」No.88 2026年冬号）",
-      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-3.htm",
+      "url": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-3.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-25T14:00+09:00",
@@ -389,9 +389,9 @@
       "importance": 1
     },
     {
-      "id": "7cc7c8e4be6e",
+      "id": "6d56cd5b8586",
       "title": "広報誌「にちぎん」（2026年冬号掲載）",
-      "url": "https://www.boj.or.jp/about/koho_nichigin/index.htm",
+      "url": "http://www.boj.or.jp/about/koho_nichigin/index.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-25T14:00+09:00",
@@ -425,9 +425,9 @@
       "importance": 1
     },
     {
-      "id": "acb914defa56",
+      "id": "452e1ffff9f1",
       "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
-      "url": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+      "url": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T16:00+09:00",
@@ -476,9 +476,9 @@
       "importance": 1
     },
     {
-      "id": "dcd3b7f224af",
+      "id": "6e9793a8d193",
       "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
-      "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T15:00+09:00",
@@ -488,9 +488,9 @@
       "importance": 1
     },
     {
-      "id": "0a8d59dd75af",
+      "id": "1fbd4ddc6451",
       "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "https://www.boj.or.jp/paym/digital/dig261224a.pdf",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224a.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T15:00+09:00",
@@ -501,9 +501,9 @@
       "importance": 1
     },
     {
-      "id": "867f5b9f631d",
+      "id": "5676e4ac6f64",
       "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "https://www.boj.or.jp/paym/digital/dig261224b.pdf",
+      "url": "http://www.boj.or.jp/paym/digital/dig261224b.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T15:00+09:00",
@@ -514,9 +514,9 @@
       "importance": 1
     },
     {
-      "id": "5d2c9baace64",
+      "id": "51bd769d66a9",
       "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
-      "url": "https://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
+      "url": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T15:00+09:00",
@@ -551,9 +551,9 @@
       "importance": 1
     },
     {
-      "id": "b1390c05b4a1",
+      "id": "35f1190be281",
       "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
+      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T12:47+09:00",
@@ -576,9 +576,9 @@
       "importance": 1
     },
     {
-      "id": "bb07e6e476bd",
+      "id": "a44932ed2464",
       "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
+      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T10:00+09:00",
@@ -613,9 +613,9 @@
       "importance": 1
     },
     {
-      "id": "5f8e5e723b72",
+      "id": "a20fc9469115",
       "title": "企業向けサービス価格指数（11月）",
-      "url": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
+      "url": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T08:50+09:00",
@@ -649,9 +649,9 @@
       "importance": 1
     },
     {
-      "id": "b0fac1da4aef",
+      "id": "3e360f77ea75",
       "title": "BIS国際資金取引統計および国際与信統計の日本分集計結果",
-      "url": "https://www.boj.or.jp/statistics/bis/ibs/index.htm",
+      "url": "http://www.boj.or.jp/statistics/bis/ibs/index.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-23T08:50+09:00",
@@ -685,9 +685,9 @@
       "importance": 1
     },
     {
-      "id": "556101639172",
+      "id": "9efd5917e045",
       "title": "日本銀行が保有する国債の銘柄別残高",
-      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-22T17:00+09:00",
@@ -699,9 +699,9 @@
       "importance": 1
     },
     {
-      "id": "38cdcc25dd22",
+      "id": "062a474be58c",
       "title": "日本銀行政策委員会月報（令和8年11月号）",
-      "url": "https://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2611.htm",
+      "url": "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2611.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-22T16:30+09:00",
@@ -712,9 +712,9 @@
       "importance": 1
     },
     {
-      "id": "62c720eefa11",
+      "id": "04de8558c83f",
       "title": "気候変動対応オペにおける貸付対象先公募の結果について",
-      "url": "https://www.boj.or.jp/mopo/measures/select/s_release/srel261222a.htm",
+      "url": "http://www.boj.or.jp/mopo/measures/select/s_release/srel261222a.htm",
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-22T16:00+09:00",
