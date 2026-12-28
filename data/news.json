@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T10:32+09:00",
-  "count": 61,
+  "updatedAt": "2026-12-28T17:44+09:00",
+  "count": 60,
   "errors": [
     "経済産業省"
   ],
@@ -30,6 +30,19 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "d9619ea07468",
+      "title": "外国為替市況（12月28日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-28T17:40+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "0e81ca5eecfc",
@@ -120,17 +133,91 @@
       "importance": 2
     },
     {
-      "id": "76745174283f",
-      "title": "外国為替市況（12月21日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261221.pdf",
-      "source": "日本銀行 統計",
+      "id": "970554fe2af9",
+      "title": "経営強化計画等の変更承認について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
+      "source": "金融庁",
       "sourceType": "一次情報",
-      "published": "2026-12-21T17:40+09:00",
+      "published": "2026-12-29T02:00+09:00",
       "categories": [
-        "証券・市場",
+        "企業戦略",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
+    },
+    {
+      "id": "a42ff0eb0472",
+      "title": "共同化措置実施計画の認定について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-29T02:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "5130e16d10b2",
+      "title": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-29T02:00+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "dff4451254bf",
+      "title": "その他,Japan Weeks 2026における講演資料を公表しました。",
+      "url": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-28T20:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "753ad21ab0c5",
+      "title": "外国監査法人等の廃業等の届出について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-28T19:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "dbb82c482d9c",
+      "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
+      "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-26T03:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "5324d1a39a4f",
+      "title": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-26T03:00+09:00",
+      "categories": [
+        "企業戦略",
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "97713095eb0f",
@@ -225,90 +312,6 @@
       "published": "2026-12-26T00:00+09:00",
       "categories": [
         "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "638e8bcac6ec",
-      "title": "その他,令和８年度第２次補正予算（案）について公表しました。",
-      "url": "https://www.fsa.go.jp/common/budget/yosan/8youkyuu-5.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T23:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "30c168ad8679",
-      "title": "令和９年度予算、機構・定員（案）について公表しました。",
-      "url": "https://www.fsa.go.jp/common/budget/yosan/9youkyuu-4.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T23:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "00981c91f7b5",
-      "title": "令和９年度税制改正大綱における金融庁関係の主要項目について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261225_2.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T20:30+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "9030f399b41a",
-      "title": "国際関係,「J.P.モルガン ジャパン マーケッツ フォーラム」における片山金融担当大臣の講演資料を掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/danwa/20261201-2.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T20:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "224b8dd8bc3d",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月15日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261215-1.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T20:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "6c3561849ad0",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣ぶら下がり記者会見の概要（令和８年12月17日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261217-1.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T20:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "19e5f257877c",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月18日）について掲載しました。",
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261218-1.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T20:00+09:00",
-      "categories": [
         "政策・統計"
       ],
       "importance": 1
@@ -743,18 +746,6 @@
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-22T10:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "45335e23d624",
-      "title": "月例経済報告（12月）",
-      "url": "https://www5.cao.go.jp/keizai3/getsurei/getsurei-index.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-21T17:16+09:00",
       "categories": [
         "政策・統計"
       ],
