@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:41+09:00",
+  "updatedAt": "2026-12-30T03:40+09:00",
   "count": 57,
   "errors": [
     "経済産業省"
@@ -32,9 +32,9 @@
       "importance": 3
     },
     {
-      "id": "517bb9e7bf2c",
+      "id": "41fa3a30bd80",
       "title": "外国為替市況（12月29日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-29T17:40+09:00",
@@ -45,9 +45,9 @@
       "importance": 2
     },
     {
-      "id": "d9619ea07468",
+      "id": "5649723c8a16",
       "title": "外国為替市況（12月28日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-28T17:40+09:00",
@@ -58,9 +58,9 @@
       "importance": 2
     },
     {
-      "id": "0e81ca5eecfc",
+      "id": "4b69d5428cb8",
       "title": "外国為替市況（12月25日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261225.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261225.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-25T17:40+09:00",
@@ -107,9 +107,9 @@
       "importance": 2
     },
     {
-      "id": "ae7f24d6fcc0",
+      "id": "70da97f23ce9",
       "title": "外国為替市況（12月24日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-24T17:40+09:00",
@@ -120,9 +120,9 @@
       "importance": 2
     },
     {
-      "id": "7300468e7b9c",
+      "id": "494cf9ab63ab",
       "title": "外国為替市況（12月23日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-23T17:40+09:00",
@@ -146,9 +146,9 @@
       "importance": 1
     },
     {
-      "id": "3614585d4f81",
+      "id": "b43787e34681",
       "title": "「民間金融機関の資産・負債」の訂正について",
-      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261229a.htm",
+      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261229a.htm",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-29T08:50+09:00",
@@ -355,9 +355,9 @@
       "importance": 1
     },
     {
-      "id": "f9db8e05c2b8",
+      "id": "fac0b6a0499c",
       "title": "統計データの公表・掲載予定（2027年1月～12月）",
-      "url": "http://www.boj.or.jp/statistics/outline/tkohyos.xlsx",
+      "url": "https://www.boj.or.jp/statistics/outline/tkohyos.xlsx",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-25T16:30+09:00",
@@ -666,9 +666,9 @@
       "importance": 1
     },
     {
-      "id": "512743f856bc",
+      "id": "3901ac56120e",
       "title": "時系列統計データ検索サイトにおける統計の掲載時刻変更について",
-      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261223a.htm",
+      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261223a.htm",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-23T14:00+09:00",
@@ -702,9 +702,9 @@
       "importance": 1
     },
     {
-      "id": "ef5d53d0b5a8",
+      "id": "daaed46a2f51",
       "title": "「BIS国際資金取引統計および国際与信統計の日本分集計結果」の訂正について",
-      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261223b.htm",
+      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261223b.htm",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-23T08:50+09:00",
