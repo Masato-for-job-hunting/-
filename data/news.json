@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T11:51+09:00",
-  "count": 60,
+  "updatedAt": "2026-12-29T19:41+09:00",
+  "count": 57,
   "errors": [
     "経済産業省"
   ],
@@ -30,6 +30,19 @@
         "政策・統計"
       ],
       "importance": 3
+    },
+    {
+      "id": "517bb9e7bf2c",
+      "title": "外国為替市況（12月29日）",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-29T17:40+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 2
     },
     {
       "id": "d9619ea07468",
@@ -113,19 +126,6 @@
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-23T17:40+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "1cdf5d567cbf",
-      "title": "外国為替市況（12月22日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-22T17:40+09:00",
       "categories": [
         "証券・市場",
         "政策・統計"
@@ -708,44 +708,6 @@
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-23T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "3344c5a63560",
-      "title": "第71回国家戦略特別区域諮問会議",
-      "url": "https://www.chisou.go.jp/tiiki/kokusentoc/shimonkaigi.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-22T17:26+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "9efd5917e045",
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-22T17:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "4ba29bf286a7",
-      "title": "2025年度（令和7年度）国民経済計算年次推計（フロー編）",
-      "url": "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-22T14:21+09:00",
       "categories": [
         "政策・統計"
       ],
