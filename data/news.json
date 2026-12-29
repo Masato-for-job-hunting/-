@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:55+09:00",
+  "updatedAt": "2026-12-29T11:51+09:00",
   "count": 60,
   "errors": [
     "経済産業省"
@@ -131,6 +131,31 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "7e0ff1f109f4",
+      "title": "貸出約定平均金利（11月）",
+      "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-29T08:50+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "3614585d4f81",
+      "title": "「民間金融機関の資産・負債」の訂正について",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261229a.htm",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-29T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "970554fe2af9",
@@ -715,37 +740,12 @@
       "importance": 1
     },
     {
-      "id": "062a474be58c",
-      "title": "日本銀行政策委員会月報（令和8年11月号）",
-      "url": "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2611.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-22T16:30+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "4ba29bf286a7",
       "title": "2025年度（令和7年度）国民経済計算年次推計（フロー編）",
       "url": "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html",
       "source": "内閣府",
       "sourceType": "一次情報",
       "published": "2026-12-22T14:21+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "7979ba4c28f3",
-      "title": "営業毎旬報告（12月20日現在）",
-      "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-22T10:00+09:00",
       "categories": [
         "政策・統計"
       ],
