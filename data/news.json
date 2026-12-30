@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-30T03:40+09:00",
-  "count": 57,
+  "updatedAt": "2026-12-30T09:19+09:00",
+  "count": 56,
   "errors": [
+    "NHK 経済",
     "経済産業省"
   ],
   "items": [
@@ -19,22 +20,9 @@
       "importance": 3
     },
     {
-      "id": "1191ff0c5848",
-      "title": "金融政策決定会合議事要旨（10月29、30日開催分）",
-      "url": "http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-23T08:50+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "41fa3a30bd80",
+      "id": "517bb9e7bf2c",
       "title": "外国為替市況（12月29日）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261229.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-29T17:40+09:00",
@@ -45,9 +33,9 @@
       "importance": 2
     },
     {
-      "id": "5649723c8a16",
+      "id": "d9619ea07468",
       "title": "外国為替市況（12月28日）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-28T17:40+09:00",
@@ -58,9 +46,9 @@
       "importance": 2
     },
     {
-      "id": "4b69d5428cb8",
+      "id": "0e81ca5eecfc",
       "title": "外国為替市況（12月25日）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261225.pdf",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261225.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-25T17:40+09:00",
@@ -107,9 +95,9 @@
       "importance": 2
     },
     {
-      "id": "70da97f23ce9",
+      "id": "ae7f24d6fcc0",
       "title": "外国為替市況（12月24日）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-24T17:40+09:00",
@@ -120,9 +108,9 @@
       "importance": 2
     },
     {
-      "id": "494cf9ab63ab",
+      "id": "7300468e7b9c",
       "title": "外国為替市況（12月23日）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
+      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-23T17:40+09:00",
@@ -131,6 +119,44 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "271bbe39ad77",
+      "title": "「貸出約定平均金利」の訂正について",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261230b.pdf",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-30T08:50+09:00",
+      "categories": [
+        "銀行・金利",
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "57649a69ebb1",
+      "title": "「利率別貸出金」の訂正について",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261230a.htm",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-30T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "4a1783d0d781",
+      "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
+      "url": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
+      "source": "日本銀行 統計",
+      "sourceType": "一次情報",
+      "published": "2026-12-30T08:50+09:00",
+      "categories": [
+        "証券・市場",
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "7e0ff1f109f4",
@@ -146,9 +172,9 @@
       "importance": 1
     },
     {
-      "id": "b43787e34681",
+      "id": "3614585d4f81",
       "title": "「民間金融機関の資産・負債」の訂正について",
-      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261229a.htm",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261229a.htm",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-29T08:50+09:00",
@@ -355,9 +381,9 @@
       "importance": 1
     },
     {
-      "id": "fac0b6a0499c",
+      "id": "f9db8e05c2b8",
       "title": "統計データの公表・掲載予定（2027年1月～12月）",
-      "url": "https://www.boj.or.jp/statistics/outline/tkohyos.xlsx",
+      "url": "http://www.boj.or.jp/statistics/outline/tkohyos.xlsx",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-25T16:30+09:00",
@@ -666,48 +692,12 @@
       "importance": 1
     },
     {
-      "id": "3901ac56120e",
+      "id": "512743f856bc",
       "title": "時系列統計データ検索サイトにおける統計の掲載時刻変更について",
-      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261223a.htm",
+      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261223a.htm",
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-23T14:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a757a7e3e238",
-      "title": "「2025年経済構造実態調査」四次集計結果 産業横断調査（企業等に関する集計及び事業所に関する集計）",
-      "url": "https://www.stat.go.jp/data/kkj/kekka/index.html",
-      "source": "総務省統計局",
-      "sourceType": "一次情報",
-      "published": "2026-12-23T09:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "3e360f77ea75",
-      "title": "BIS国際資金取引統計および国際与信統計の日本分集計結果",
-      "url": "http://www.boj.or.jp/statistics/bis/ibs/index.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-23T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "daaed46a2f51",
-      "title": "「BIS国際資金取引統計および国際与信統計の日本分集計結果」の訂正について",
-      "url": "https://www.boj.or.jp/statistics/outline/notice_2026/not261223b.htm",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-23T08:50+09:00",
       "categories": [
         "政策・統計"
       ],
