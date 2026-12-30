@@ -1,8 +1,7 @@
 {
-  "updatedAt": "2026-12-30T09:19+09:00",
-  "count": 56,
+  "updatedAt": "2026-12-30T16:03+09:00",
+  "count": 54,
   "errors": [
-    "NHK 経済",
     "経済産業省"
   ],
   "items": [
@@ -119,6 +118,18 @@
         "政策・統計"
       ],
       "importance": 2
+    },
+    {
+      "id": "8d2f81be1b1c",
+      "title": "決済動向（11月）",
+      "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "source": "日本銀行",
+      "sourceType": "一次情報",
+      "published": "2026-12-30T11:00+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
     },
     {
       "id": "271bbe39ad77",
@@ -618,19 +629,6 @@
       "importance": 1
     },
     {
-      "id": "35f1190be281",
-      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
-      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T12:47+09:00",
-      "categories": [
-        "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "8052ef6ca08a",
       "title": "内閣府が利用するメール配信サービスに対する不正アクセスによる個人情報漏えいについて【続報】",
       "url": "https://www.cao.go.jp/others/csi/security/20261224notice.html",
@@ -638,19 +636,6 @@
       "sourceType": "一次情報",
       "published": "2026-12-24T10:26+09:00",
       "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a44932ed2464",
-      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T10:00+09:00",
-      "categories": [
-        "銀行・金利",
         "政策・統計"
       ],
       "importance": 1
@@ -686,18 +671,6 @@
       "source": "日本銀行",
       "sourceType": "一次情報",
       "published": "2026-12-24T08:50+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "512743f856bc",
-      "title": "時系列統計データ検索サイトにおける統計の掲載時刻変更について",
-      "url": "http://www.boj.or.jp/statistics/outline/notice_2026/not261223a.htm",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-23T14:00+09:00",
       "categories": [
         "政策・統計"
       ],
