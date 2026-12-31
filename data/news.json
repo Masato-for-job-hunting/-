@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T10:52+09:00",
-  "count": 50,
+  "updatedAt": "2026-12-31T18:09+09:00",
+  "count": 40,
   "errors": [
     "経済産業省"
   ],
@@ -107,17 +107,16 @@
       "importance": 2
     },
     {
-      "id": "ae7f24d6fcc0",
-      "title": "外国為替市況（12月24日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
-      "source": "日本銀行 統計",
+      "id": "0446033d790e",
+      "title": "統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口",
+      "url": "https://www.stat.go.jp/data/jinsui/topics/topi1500.html",
+      "source": "総務省統計局",
       "sourceType": "一次情報",
-      "published": "2026-12-24T17:40+09:00",
+      "published": "2026-12-31T09:00+09:00",
       "categories": [
-        "証券・市場",
         "政策・統計"
       ],
-      "importance": 2
+      "importance": 1
     },
     {
       "id": "8d2f81be1b1c",
@@ -189,6 +188,18 @@
       "source": "日本銀行 統計",
       "sourceType": "一次情報",
       "published": "2026-12-29T08:50+09:00",
+      "categories": [
+        "政策・統計"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "fc3fbe749572",
+      "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+      "source": "金融庁",
+      "sourceType": "一次情報",
+      "published": "2026-12-29T03:00+09:00",
       "categories": [
         "政策・統計"
       ],
@@ -366,19 +377,6 @@
       "importance": 1
     },
     {
-      "id": "0e79572a0cff",
-      "title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261225-2/20261225.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T00:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
       "id": "8726e177092d",
       "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
       "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
@@ -497,132 +495,6 @@
       "source": "総務省統計局",
       "sourceType": "一次情報",
       "published": "2026-12-25T09:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "452e1ffff9f1",
-      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
-      "url": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T16:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a3aa04361fb5",
-      "title": "人工知能（AI）技術の利用と消費者問題に関する専門調査会報告書【12月22日付】",
-      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/houkoku/202612_ai_houkoku.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T15:21+09:00",
-      "categories": [
-        "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "d8f155ee70ee",
-      "title": "人工知能（AI）技術の利用と消費者問題に関する消費者委員会意見【12月23日付】",
-      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/1223_iken.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T15:21+09:00",
-      "categories": [
-        "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "a3f6ebf69142",
-      "title": "第504回消費者委員会本会議【12月23日開催】",
-      "url": "https://www.cao.go.jp/consumer/iinkai/2026/504/shiryou/index.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T15:21+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "6e9793a8d193",
-      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
-      "url": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T15:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "1fbd4ddc6451",
-      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "http://www.boj.or.jp/paym/digital/dig261224a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T15:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "5676e4ac6f64",
-      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "http://www.boj.or.jp/paym/digital/dig261224b.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T15:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "51bd769d66a9",
-      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
-      "url": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T15:00+09:00",
-      "categories": [
-        "銀行・金利",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "b776a7424351",
-      "title": "農薬第二専門調査会（第57回）の開催について（非公開）【1月7日開催】",
-      "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai2_senmon_57.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T14:42+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "7d41f6243fde",
-      "title": "景気動向指数（令和8年10月分速報からの改訂状況）",
-      "url": "https://www.esri.cao.go.jp/jp/stat/di/di.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-24T13:42+09:00",
       "categories": [
         "政策・統計"
       ],
