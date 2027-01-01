@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T12:39+09:00",
-  "count": 36,
+  "updatedAt": "2027-01-01T21:27+09:00",
+  "count": 26,
   "errors": [
     "経済産業省"
   ],
@@ -53,31 +53,6 @@
       "published": "2026-12-28T17:40+09:00",
       "categories": [
         "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "0e81ca5eecfc",
-      "title": "外国為替市況（12月25日）",
-      "url": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261225.pdf",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T17:40+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "28a2a32372d8",
-      "title": "（論文）企業物価指数・2025年基準改定の最終案",
-      "url": "http://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T14:00+09:00",
-      "categories": [
         "政策・統計"
       ],
       "importance": 2
@@ -347,106 +322,6 @@
       "source": "金融庁",
       "sourceType": "一次情報",
       "published": "2026-12-26T00:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "8726e177092d",
-      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
-      "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T17:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "f9db8e05c2b8",
-      "title": "統計データの公表・掲載予定（2027年1月～12月）",
-      "url": "http://www.boj.or.jp/statistics/outline/tkohyos.xlsx",
-      "source": "日本銀行 統計",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T16:30+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "2cd7fe570c07",
-      "title": "第16回人工知能（AI）技術の利用と消費者問題に関する専門調査会 議事録掲載【12月10日開催】",
-      "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/016/gijiroku/index.html",
-      "source": "内閣府",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T16:17+09:00",
-      "categories": [
-        "IT・通信",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "da10d5696c80",
-      "title": "国債市場の流動性指標（11月）",
-      "url": "http://www.boj.or.jp/paym/bond/ryudo.pdf",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T16:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "4eaaab376b09",
-      "title": "【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）",
-      "url": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T14:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "e0ee22ef2e88",
-      "title": "【地域の底力】北海道函館市（広報誌「にちぎん」No.88 2026年冬号）",
-      "url": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T14:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "484f235e2a1d",
-      "title": "【インタビュー】特殊メイクアップアーティスト、株式会社メイクアップディメンションズ代表取締役 江川悦子氏（広報誌「にちぎん」No.88 2026年冬号）",
-      "url": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-3.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T14:00+09:00",
-      "categories": [
-        "証券・市場",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "6d56cd5b8586",
-      "title": "広報誌「にちぎん」（2026年冬号掲載）",
-      "url": "http://www.boj.or.jp/about/koho_nichigin/index.htm",
-      "source": "日本銀行",
-      "sourceType": "一次情報",
-      "published": "2026-12-25T14:00+09:00",
       "categories": [
         "政策・統計"
       ],
