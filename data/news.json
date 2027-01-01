@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T21:27+09:00",
-  "count": 26,
+  "updatedAt": "2027-01-02T05:19+09:00",
+  "count": 17,
   "errors": [
     "経済産業省"
   ],
@@ -213,115 +213,6 @@
       "source": "金融庁",
       "sourceType": "一次情報",
       "published": "2026-12-28T19:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "dbb82c482d9c",
-      "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
-      "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T03:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "5324d1a39a4f",
-      "title": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T03:00+09:00",
-      "categories": [
-        "企業戦略",
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "97713095eb0f",
-      "title": "その他,つみたて投資枠対象商品届出一覧及びつみたて投資枠対象商品の概要を更新しました。",
-      "url": "https://www.fsa.go.jp/policy/nisa2/products/index.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "aa5e08c29fa1",
-      "title": "その他,「金融庁の１年（2025事務年度版）」について公表しました。",
-      "url": "https://www.fsa.go.jp/common/paper/2025/index.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "34fcd5988906",
-      "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令」等の公布及びパブリックコメントの結果について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/sonota/20261225.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "7485bb0abe41",
-      "title": "ファンドモニタリング調査（第３回）の結果概要について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261225/20261225.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T02:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "f2f0f9dbd76d",
-      "title": "「店頭FX業者の決済リスク管理強化に向けた規制導入」に係る規制の政策評価（RIA）について公表しました。",
-      "url": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T01:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "6cd2472dd9cc",
-      "title": "「地域の資金循環検討会」（第２回）資料の掲載について公表しました。",
-      "url": "https://www.fsa.go.jp/singi/shikin_junkan/index.html#c02_20261209",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T01:00+09:00",
-      "categories": [
-        "政策・統計"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "f4e304bfdc22",
-      "title": "G-SIB及びD-SIBの資本賦課水準の変更について公表しました。",
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261225.html",
-      "source": "金融庁",
-      "sourceType": "一次情報",
-      "published": "2026-12-26T00:00+09:00",
       "categories": [
         "政策・統計"
       ],
